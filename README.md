@@ -1,12 +1,12 @@
 <p align="center">
-<img width="500" src="https://i.imgur.com/kwRzggP.png">
+<img width="550" src="https://i.imgur.com/kwRzggP.png">
 
 <p align="center">
 <a href="https://astrozgalaxy.atabook.org/">
-<img width="250" src="https://i.imgur.com/5tNp1pG.png">
+<img width="150" src="https://i.imgur.com/5tNp1pG.png">
 </a>
 <a href="https://astrozdreamz.straw.page/">
-<img width="250" src="https://i.imgur.com/d1R2OjU.png">
+<img width="150" src="https://i.imgur.com/d1R2OjU.png">
 </a>
 
 <p align="center">
