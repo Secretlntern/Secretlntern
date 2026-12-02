@@ -2,7 +2,7 @@
 <img width="550" src="https://i.imgur.com/kwRzggP.png">
 
 <p align="center">
-<a href="https://astrozgalaxy.atabook.org/">
+<a href="https://novaliite.atabook.org/">
 <img width="150" src="https://i.imgur.com/5tNp1pG.png">
 </a>
 <a href="https://astrozdreamz.straw.page/">
